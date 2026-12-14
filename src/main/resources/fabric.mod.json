@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmare_night",
+  "version": "${version}",
+  "name": "Nightmare Night",
+  "description": "A votable full-moon event: a wheel assigns Saviours and Nightmares, everyone is teleported into spruce forests, and the night is unskippable.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": { "main": ["dev.nightmarenight.NightmareNight"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
