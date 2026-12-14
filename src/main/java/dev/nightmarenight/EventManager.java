@@ -28,7 +28,6 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.Attribute;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import net.minecraft.world.entity.monster.Zombie;
 import net.minecraft.world.level.GameType;
 import net.minecraft.world.level.levelgen.Heightmap;
 
@@ -359,7 +358,7 @@ public final class EventManager {
         Mob m = type.spawn(lvl, pos, EntitySpawnReason.EVENT);
         if (m == null) { NightmareNight.LOG.warn("Could not spawn {}", r); return; }
         boolean powered = special && saviour;
-        if (m instanceof Zombie z) z.setBaby(false);
+        m.setBaby(false);
 
         double hp = saviour ? cfg.saviourHealth * (powered ? cfg.poweredMultiplier : 1) : cfg.nightmareHealth;
         double dmg = saviour ? cfg.saviourDamage * (powered ? 1.5 : 1) : cfg.nightmareDamage;

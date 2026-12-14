@@ -42,7 +42,7 @@ public final class NightmareNight implements ModInitializer {
             dispatcher.register(Commands.literal("nightmareAccept").executes(c -> vote(c.getSource(), true)));
             dispatcher.register(Commands.literal("nightmareIgnore").executes(c -> vote(c.getSource(), false)));
 
-            LiteralArgumentBuilder<CommandSourceStack> admin = Commands.literal("nightmare").requires(McCompat::isAdmin);
+            LiteralArgumentBuilder<CommandSourceStack> admin = Commands.literal("nightmare").requires(McCompat.admin());
             admin.then(Commands.literal("start")
                     .executes(c -> start(c.getSource(), false))
                     .then(Commands.literal("special").executes(c -> start(c.getSource(), true))));

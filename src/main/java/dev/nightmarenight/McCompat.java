@@ -2,6 +2,7 @@ package dev.nightmarenight;
 
 import com.mojang.brigadier.exceptions.CommandSyntaxException;
 import net.minecraft.commands.CommandSourceStack;
+import net.minecraft.commands.Commands;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
@@ -10,6 +11,7 @@ import net.minecraft.world.level.Level;
 
 import java.util.Locale;
 import java.util.Set;
+import java.util.function.Predicate;
 
 /**
  * EVERY call that is likely to break between Minecraft versions lives here
@@ -48,7 +50,8 @@ public final class McCompat {
     }
 
     // ---- permissions ----
-    public static boolean isAdmin(CommandSourceStack src) { return src.hasPermission(2); }
+    /** 1.21.11: CommandSourceStack#hasPermission(int) was replaced by Commands.hasPermission(Commands.LEVEL_*). */
+    public static Predicate<CommandSourceStack> admin() { return Commands.hasPermission(Commands.LEVEL_GAMEMASTERS); }
 
     // ---- dimensions (enum, so we never touch Identifier/ResourceLocation) ----
     public static String dimName(ServerLevel l) {
