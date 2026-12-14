@@ -6,7 +6,7 @@ Run:  python3 tools/gen_assets.py
 import json, os, subprocess, random
 from PIL import Image, ImageDraw
 
-ROOT = os.path.join(os.path.dirname(__file__), "..", "resourcepack")
+ROOT = os.path.join(os.path.dirname(__file__), "..", "src", "main", "resources")
 NS = os.path.join(ROOT, "assets", "nightmare_night")
 random.seed(1313)
 
@@ -188,7 +188,7 @@ def main():
     ev = synth()
     w(os.path.join(NS, "sounds.json"), {e: {"sounds": [f"nightmare_night:{n}"], "subtitle": f"nightmare_night.subtitle.{e}"} for e, n in ev.items()})
     w(os.path.join(NS, "lang", "en_us.json"), {f"nightmare_night.subtitle.{e}": e.replace(".", ": ").replace("_", " ").title() for e in ev})
-    w(os.path.join(ROOT, "pack.mcmeta"), {"pack": {"description": "Nightmare Night - creatures and sounds", "pack_format": 75, "min_format": 75, "max_format": 75}})
+    w(os.path.join(os.path.dirname(__file__), "pack.mcmeta"), {"pack": {"description": "Nightmare Night - creatures and sounds", "pack_format": 75, "min_format": 75, "max_format": 75}})
     print("generated", len(ROLES), "creatures (", len(cases), "part models ),", len(ev), "sounds")
 
 if __name__ == "__main__":

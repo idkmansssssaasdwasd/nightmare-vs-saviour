@@ -1,0 +1,98 @@
+{
+  "ambient.whisper": {
+    "sounds": [
+      "nightmare_night:ambient_whisper"
+    ],
+    "subtitle": "nightmare_night.subtitle.ambient.whisper"
+  },
+  "ambient.heartbeat": {
+    "sounds": [
+      "nightmare_night:ambient_heartbeat"
+    ],
+    "subtitle": "nightmare_night.subtitle.ambient.heartbeat"
+  },
+  "event.start": {
+    "sounds": [
+      "nightmare_night:event_start"
+    ],
+    "subtitle": "nightmare_night.subtitle.event.start"
+  },
+  "wheel.tick": {
+    "sounds": [
+      "nightmare_night:wheel_tick"
+    ],
+    "subtitle": "nightmare_night.subtitle.wheel.tick"
+  },
+  "wheel.spin": {
+    "sounds": [
+      "nightmare_night:wheel_spin"
+    ],
+    "subtitle": "nightmare_night.subtitle.wheel.spin"
+  },
+  "wheel.reveal": {
+    "sounds": [
+      "nightmare_night:wheel_reveal"
+    ],
+    "subtitle": "nightmare_night.subtitle.wheel.reveal"
+  },
+  "ability.roar": {
+    "sounds": [
+      "nightmare_night:ability_roar"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.roar"
+  },
+  "ability.omen": {
+    "sounds": [
+      "nightmare_night:ability_omen"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.omen"
+  },
+  "ability.whistle": {
+    "sounds": [
+      "nightmare_night:ability_whistle"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.whistle"
+  },
+  "ability.chain": {
+    "sounds": [
+      "nightmare_night:ability_chain"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.chain"
+  },
+  "ability.foxfire": {
+    "sounds": [
+      "nightmare_night:ability_foxfire"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.foxfire"
+  },
+  "ability.howl": {
+    "sounds": [
+      "nightmare_night:ability_howl"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.howl"
+  },
+  "ability.wail": {
+    "sounds": [
+      "nightmare_night:ability_wail"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.wail"
+  },
+  "ability.whisper_pretty": {
+    "sounds": [
+      "nightmare_night:ability_whisper_pretty"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.whisper_pretty"
+  },
+  "ability.swap": {
+    "sounds": [
+      "nightmare_night:ability_swap"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.swap"
+  },
+  "ability.lightsout": {
+    "sounds": [
+      "nightmare_night:ability_lightsout"
+    ],
+    "subtitle": "nightmare_night.subtitle.ability.lightsout"
+  }
+}

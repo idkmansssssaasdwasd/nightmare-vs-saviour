@@ -62,25 +62,23 @@ taiga preference, creature health/damage/speed, name tags, and four **rig calibr
 `partBlockLight`, `partSkyLight`). `minPlayers: 1` lets you solo-test.
 
 ## Install
-**Server:** Java 21, Fabric Loader ≥0.18.0, Fabric API for 1.21.11; drop `nightmare-night-0.1.0.jar` in `mods/`. **Players: nothing.**
-Host the resource pack so models and sounds appear:
-```
-# server.properties
-resource-pack=https://your.host/NightmareNight-resourcepack.zip
-resource-pack-sha1=<contents of NightmareNight-resourcepack.sha1>
-require-resource-pack=true
-```
-Without the pack the creatures show as floating paper and custom sounds are silent.
+**Singleplayer / LAN (simplest):** Java 21, Minecraft **1.21.11** with Fabric Loader ≥0.18.0 and Fabric API in your normal `mods` folder,
+plus `nightmare-night-0.1.0.jar`. That's it - the creature models and sounds are bundled in the jar and load automatically.
+Create a world with **cheats on** (or Open to LAN with cheats allowed) so `/nightmare start` works. `minPlayers: 1` lets you solo-test.
+For LAN, friends need the same jar installed (they only need the models/sounds; the event itself runs on the host).
+
+**Dedicated server:** same jar in the server's `mods` folder. Vanilla players need nothing extra if you host
+`NightmareNight-resourcepack.zip` (built by CI) via `server.properties` (`resource-pack`, `resource-pack-sha1`, `require-resource-pack=true`).
+Players who install the jar themselves don't need the zip.
 
 ## Build
 ```
 gradle wrapper --gradle-version 9.2.1     # once, then commit the wrapper
 ./gradlew build                            # -> build/libs/nightmare-night-0.1.0.jar
-python3 tools/gen_assets.py                # regenerates resourcepack/ (Pillow + ffmpeg)
-(cd resourcepack && zip -r ../NightmareNight-resourcepack.zip .)
+python3 tools/gen_assets.py                # regenerates src/main/resources/assets (Pillow + ffmpeg); already committed
 ./gradlew runServer                        # dev server
 ```
-GitHub Actions (`.github/workflows/build.yml`) builds the jar and the pack on every push and attaches both to `v*` releases.
+GitHub Actions (`.github/workflows/build.yml`) builds the jar (assets included) and the standalone pack zip on every push and attaches both to `v*` releases.
 
 ## Safety / robustness
 * Return points are written to `config/nightmare_night_state.json` **before** anyone moves (atomic write).
@@ -106,5 +104,5 @@ GitHub Actions (`.github/workflows/build.yml`) builds the jar and the pack on ev
   keyframes. Better models drop into the same part names. Paper + BetterModel would give smoother animation than this rig.
 * Rig updates run as `/data merge` commands every 3 ticks per part (6 per creature): fine for ~15 creatures, heavy for dozens.
 * The wheel is title-screen text with sound, not a graphical wheel.
-* Sounds are synthesized, atmospheric but rough; replace any `.ogg` in `resourcepack/`.
+* Sounds are synthesized, atmospheric but rough; replace any `.ogg` in `src/main/resources/assets/nightmare_night/sounds/`.
 * Daylight cycle is restored to *on*; players in the Nether/End are pulled to the Overworld and returned afterwards.

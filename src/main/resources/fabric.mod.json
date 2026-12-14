@@ -3,10 +3,10 @@
   "id": "nightmare_night",
   "version": "${version}",
   "name": "Nightmare Night",
-  "description": "A votable full-moon event: a wheel assigns Saviours and Nightmares, everyone is teleported into spruce forests, and the night is unskippable.",
+  "description": "A votable full-moon event: wheels pick saviour and nightmare creatures, everyone is teleported into spruce forests, and the night is unskippable. Works in singleplayer, LAN and on dedicated servers.",
   "authors": ["You"],
   "license": "MIT",
-  "environment": "server",
+  "environment": "*",
   "entrypoints": { "main": ["dev.nightmarenight.NightmareNight"] },
   "depends": {
     "fabricloader": ">=0.18.0",

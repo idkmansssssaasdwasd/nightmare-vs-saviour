@@ -1,0 +1,293 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "part_sasquatch_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_sasquatch_head"
+        }
+      },
+      {
+        "when": "part_sasquatch_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_sasquatch_body"
+        }
+      },
+      {
+        "when": "part_sasquatch_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_sasquatch_arm"
+        }
+      },
+      {
+        "when": "part_sasquatch_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_sasquatch_leg"
+        }
+      },
+      {
+        "when": "part_mothman_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_mothman_head"
+        }
+      },
+      {
+        "when": "part_mothman_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_mothman_body"
+        }
+      },
+      {
+        "when": "part_mothman_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_mothman_arm"
+        }
+      },
+      {
+        "when": "part_mothman_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_mothman_leg"
+        }
+      },
+      {
+        "when": "part_el_silbon_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_el_silbon_head"
+        }
+      },
+      {
+        "when": "part_el_silbon_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_el_silbon_body"
+        }
+      },
+      {
+        "when": "part_el_silbon_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_el_silbon_arm"
+        }
+      },
+      {
+        "when": "part_el_silbon_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_el_silbon_leg"
+        }
+      },
+      {
+        "when": "part_krampus_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_krampus_head"
+        }
+      },
+      {
+        "when": "part_krampus_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_krampus_body"
+        }
+      },
+      {
+        "when": "part_krampus_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_krampus_arm"
+        }
+      },
+      {
+        "when": "part_krampus_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_krampus_leg"
+        }
+      },
+      {
+        "when": "part_kitsune_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kitsune_head"
+        }
+      },
+      {
+        "when": "part_kitsune_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kitsune_body"
+        }
+      },
+      {
+        "when": "part_kitsune_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kitsune_arm"
+        }
+      },
+      {
+        "when": "part_kitsune_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kitsune_leg"
+        }
+      },
+      {
+        "when": "part_wendigo_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_wendigo_head"
+        }
+      },
+      {
+        "when": "part_wendigo_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_wendigo_body"
+        }
+      },
+      {
+        "when": "part_wendigo_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_wendigo_arm"
+        }
+      },
+      {
+        "when": "part_wendigo_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_wendigo_leg"
+        }
+      },
+      {
+        "when": "part_banshee_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_banshee_head"
+        }
+      },
+      {
+        "when": "part_banshee_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_banshee_body"
+        }
+      },
+      {
+        "when": "part_banshee_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_banshee_arm"
+        }
+      },
+      {
+        "when": "part_banshee_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_banshee_leg"
+        }
+      },
+      {
+        "when": "part_kuchisake_onna_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kuchisake_onna_head"
+        }
+      },
+      {
+        "when": "part_kuchisake_onna_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kuchisake_onna_body"
+        }
+      },
+      {
+        "when": "part_kuchisake_onna_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kuchisake_onna_arm"
+        }
+      },
+      {
+        "when": "part_kuchisake_onna_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_kuchisake_onna_leg"
+        }
+      },
+      {
+        "when": "part_doppelganger_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_doppelganger_head"
+        }
+      },
+      {
+        "when": "part_doppelganger_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_doppelganger_body"
+        }
+      },
+      {
+        "when": "part_doppelganger_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_doppelganger_arm"
+        }
+      },
+      {
+        "when": "part_doppelganger_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_doppelganger_leg"
+        }
+      },
+      {
+        "when": "part_hollow_warden_head",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_hollow_warden_head"
+        }
+      },
+      {
+        "when": "part_hollow_warden_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_hollow_warden_body"
+        }
+      },
+      {
+        "when": "part_hollow_warden_arm",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_hollow_warden_arm"
+        }
+      },
+      {
+        "when": "part_hollow_warden_leg",
+        "model": {
+          "type": "minecraft:model",
+          "model": "nightmare_night:item/part_hollow_warden_leg"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}
